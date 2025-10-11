@@ -2,4 +2,8 @@
 
 > In this project, the aim is to make a fun Minecraft mod based on the Anime One Piece.
 
-Docs will be placed in this area for new implementations of how to create and how to setup the environment for creating the mod
+Documents will be placed in this area for new implementations on how to create and set up the environment for developing the mod.
+
+## Here is the list of linked Documents
+
+1. [NPC General Documents](https://github.com/K1ngDiZzY/MineMod/wiki/NPC-General)
