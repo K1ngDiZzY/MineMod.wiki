@@ -1,1 +1,0 @@
-curious what this side bar is
